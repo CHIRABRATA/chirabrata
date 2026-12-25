@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://media.giphy.com/media/qzu5DA3RXa4kF1L8ca/giphy.gif" alt="Suit-up" width="720"/>
+<img src="https://media.giphy.com/media/qzu5DA3RXa4kF1L8ca/giphy.gif" alt="Suit-up" width="360"/>
 
 <br/>
 
